@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cohort Gamified Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cohort Floors Gamification</h1>
+  </header>
+
+  <!-- Login Section -->
+  <section id="loginSection" class="login">
+    <label for="role">Select Role:</label>
+    <select id="role">
+      <option value="student">Student</option>
+      <option value="mentor">Mentor</option>
+      <option value="floor">Floorwing</option>
+      <option value="admin">Administrator</option>
+    </select>
+
+    <label for="username">Enter Name:</label>
+    <input type="text" id="username" placeholder="Your Name">
+
+    <div id="passwordBox" class="hidden">
+      <label for="password">Enter Password:</label>
+      <input type="password" id="password" placeholder="Password">
+    </div>
+
+    <button onclick="login()">Login</button>
+  </section>
+
+  <!-- Dashboard Section -->
+  <section id="dashboard" class="hidden">
+    <h2 id="dashTitle"></h2>
+    <div id="dashContent"></div>
+    <button onclick="logout()" class="logoutBtn">Logout</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

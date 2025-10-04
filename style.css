@@ -1,0 +1,95 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #f0f4f9);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #4c6ef5, #5c7cfa);
+  color: white;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+section {
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 550px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: linear-gradient(90deg, #4c6ef5, #5c7cfa);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #364fc7, #3b5bdb);
+  transform: scale(1.05);
+}
+
+.logoutBtn {
+  background: linear-gradient(90deg, #d6336c, #e64980);
+  margin-top: 20px;
+}
+
+.logoutBtn:hover {
+  background: linear-gradient(90deg, #a61e4d, #c22566);
+  transform: scale(1.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #4c6ef5;
+  color: white;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #e7f0ff;
+}
